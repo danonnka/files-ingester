@@ -1,0 +1,2 @@
+  dir: "./data"
+  endpoint: "http://localhost:8089"

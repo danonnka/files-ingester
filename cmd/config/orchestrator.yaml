@@ -1,0 +1,2 @@
+  kafka_addr: "localhost:9092"
+  server_addr: ":8089"

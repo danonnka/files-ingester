@@ -1,0 +1,3 @@
+  dir: "./data"
+  count: 5
+  time_re_create: "2s"
